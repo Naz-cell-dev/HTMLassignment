@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Nazanin's First Web Page</title>
+</head>
+<body>
+
+<h1>My&nbsp;First Web Page</h1>
+<h2>By: Nazanin Rahmani Name</h2>
+<h3>September 19, 2025</h3>
+
+<p>Lorem ipsum</br>Dolor sit amet, <b><i>consectetur adipiscing</b></i> elit. Duis id diam blandit, condimentum urna in, dapibus nisi. Morbi convallis <i>eu massa quis faucibus</i>. In hac habitasse platea dictumst.</p>
+
+<p><a href="http://www.google.ca" target="_blank">Click Here to go to Google</a></p>
+
+<p>Mauris lacinia enim nec elementum gravida. Fusce pulvinar id eros at molestie. <u>Vestibulum feugiat</u> lectus eget dolor condimentum, eu porttitor magna porttitor. Mauris iaculis augue justo, a varius mi blandit a. Fusce viverra neque nec dui tincidunt aliquet. Sed placerat massa quis risus vestibulum, a porttitor libero mollis.</p>
+
+<p>><a href="http://www.virgingalactic.com/" target="_blank"><img src="images\rocket.gif"></p>
+
+<ol>
+<li>List item one</li>
+<li>List item two</li>
+<li>List item three</li>
+</ol>
+
+<table border="1" style="width:50%">
+<tr>
+<td><a href="index.html">Home Page</a></td>
+<td><a href="page2.html">Page Two</a></td>
+</tr>
+</table>
+
+</body>
+</html>
